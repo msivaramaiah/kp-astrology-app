@@ -2,7 +2,6 @@
 name = "kp-astrology-pro"
 version = "1.0.0"
 description = "KP Astrology 4-Step and DBASP App"
-readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "flet==0.28.3"
