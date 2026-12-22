@@ -23,13 +23,18 @@ jobs:
           distribution: "temurin"
           java-version: "17"
 
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: "stable"
+
       - name: Install Flet
         run: |
           python -m pip install --upgrade pip
           pip install flet==0.28.3
 
       - name: Build Android APK
-        run: flet build apk --yes --verbose
+        run: flet build apk --verbose
 
       - name: Upload APK File
         uses: actions/upload-artifact@v4
